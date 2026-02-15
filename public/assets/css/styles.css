@@ -1,0 +1,25 @@
+@import url("header.css");
+@import url("custom-font.css");
+@import url("hero-section.css");
+@import url("first-section.css");
+@import url("second-section.css");
+@import url("third-section.css");
+
+body {
+    background-color: #2C0F29;
+    color: white;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+
+
+
+
+
+
+
+
+
+

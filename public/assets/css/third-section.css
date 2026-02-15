@@ -1,0 +1,23 @@
+/* ================= SECTION 3 ================= */
+
+/* CTA Subheading */
+.cta-subheading {
+    font-family: 'Gotham Black', sans-serif;
+}
+
+/* Footer email form override */
+.footer .email-form {
+    border: 2px solid #E7EEF0;
+    height: 10vh;
+}
+
+/* Card hover animation */
+.section3-card {
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.section3-card:hover {
+    transform: translateY(-10px) scale(1.04);
+    border-radius: 999px;
+    box-shadow: 0 20px 35px rgba(224, 26, 89, 0.25);
+}

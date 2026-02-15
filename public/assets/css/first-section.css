@@ -1,0 +1,37 @@
+/* ================= SECTION 1 ================= */
+
+/* Heading icon */
+.heading-icon {
+    width: 8vw;
+    right: -2vw;
+}
+
+/* Tag styles */
+.tag-item {
+    color: #ffffff;
+    font-size: 1rem;
+}
+
+.hashtag {
+    font-family: 'Gotham Bold', sans-serif;
+}
+
+.tag-text {
+    font-family: 'Gotham Light', sans-serif;
+}
+
+.tag-wrapper {
+    gap: 1rem;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+    .heading-icon {
+        width: 20vw;
+    }
+
+    .tag-item {
+        font-size: 0.9rem !important;
+    }
+}

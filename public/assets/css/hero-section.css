@@ -1,0 +1,147 @@
+/* ================= HERO SECTION ================= */
+
+.hero-section {
+    background: #2C0F29;
+}
+
+.hero-bottom {
+    background: linear-gradient(
+        90deg,
+        #8E608E 0%,
+        #402640 71%,
+        #371A34 100%
+    );
+}
+
+/* ================= HERO BACKGROUND IMAGE ================= */
+
+.hero-bg {
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.hero-bg img {
+    width: 55vw;
+    height: auto;
+}
+
+@media (max-width: 768px) {
+    .hero-bg {
+        opacity: 0.3;
+        width: 60vw;
+    }
+}
+
+/* ================= TYPOGRAPHY ================= */
+
+.title {
+    font-family: 'Gotham Black', sans-serif;
+}
+
+.title-alt {
+    color: #C6AAC6;
+}
+
+.subheading {
+    font-family: 'Gotham Medium', sans-serif;
+}
+
+.subtitle {
+    font-family: 'Gotham Light', sans-serif;
+    color: #8F618F;
+}
+
+.cta-text {
+    font-family: 'Gotham Light', sans-serif;
+}
+
+/* ================= EMAIL FORM ================= */
+
+.email-form {
+    background: #ffffff;
+    border: 2px solid #8F618F;
+    border-radius: 999px;
+    height: 10vh;
+}
+
+.email-form .form-control {
+    background: transparent;
+    color: #431F43;
+    font-family: 'Gotham Medium', sans-serif;
+    padding: 0.65rem 1rem;
+}
+
+.email-form .form-control::placeholder {
+    color: #431F43;
+}
+
+input {
+    border-radius: 999px !important;
+    margin-left: 0.5vw;
+}
+
+/* Signup button */
+.signup-btn {
+    background: #E01A59;
+    color: #fff;
+    border-radius: 999px;
+    border: none;
+    height: 10vh;
+    padding: 0 1.5rem;
+    font-family: 'Gotham Bold', sans-serif;
+    white-space: nowrap;
+}
+
+.signup-btn:hover,
+.signup-btn:focus,
+.signup-btn:active,
+.signup-btn:focus:active {
+    background: #c5154e !important;
+    color: #fff !important;
+    border: none !important;
+    box-shadow: none !important;
+    transform: translateX(3px);
+}
+
+/* Arrow animation */
+.signup-btn i {
+    transition: transform 0.3s ease;
+}
+
+.signup-btn:hover i {
+    transform: translateX(4px);
+}
+
+/* ================= BETA PILL ================= */
+
+.beta-pill {
+    background: #C6AAC6;
+    color: #8F618F;
+    padding: 0.35rem 0.9rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-family: 'Gotham Bold', sans-serif;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+    .email-form {
+        height: 7vh !important;
+    }
+
+    .signup-btn {
+        height: 7vh !important;
+    }
+
+    .footer .email-form {
+        height: 5vh !important;
+    }
+
+    .footer .signup-btn {
+        height: 5vh !important;
+    }
+}

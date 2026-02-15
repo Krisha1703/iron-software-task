@@ -1,0 +1,53 @@
+{
+  "hero": {
+    "subheading": "Building on the success of IronPDF for .NET",
+    "title1": "Beta Software Program",
+    "title2": "IronPDF for C++",
+    "subtitle": "Comming soon",
+    "ctaHeading": "Be one of the first",
+    "ctaSubheading": "Sign up NOW to get early access!",
+    "ctaNote": {
+        "pillText": "# Coming Soon",
+        "textBefore": "IronPDF Beta Program also coming soon for",
+        "boldItems": ["Python", "Java", "Node.js"]
+    }
+
+  },
+  "section1": {
+    "heading": "IronPDF for C++",
+    "tags": ["Generate PDFS from HTML in C++", "Combine, split and modify PDFs quickly in C++", "Extract text and images from PDFs using C++"],
+    "text1": "The new <strong>IronPDF library for C++</strong> will enhance the C++ developer’s tool set with robust PDF generation and conversion capabilities. Developers will be able to generate new PDFs from HTML content (from text or from URL), as well as to combine, split, extract, and modify content from existing PDFs.",
+    "text2": "<strong>IronPDF for C++</strong> will help developers create C++ applications that can do all of these PDF processing tasks and more, with speed, precision, control, and excellence."
+  },
+
+  "section2": {
+    "heading1": "Why make a ",
+    "heading2": "C++ PDF Library",
+    "text1": "C++ is one of the most popular, oldest, and important programming languages in use, being the language of choice in low-level systems and network programming and other domains where performance is critical.",
+    "text2": "The release of IronPDF for C++ will aid developers in building performant applications that can carry out PDF-related processing tasks"
+  },
+
+  "section3": {
+    "heading1": "Early Access to ",
+    "heading2": "C++ PDF Library",
+    "text": "Joining the early access program will allow you to collaborate closely with our engineering team. You will be playing a key role in the development process as you share your early experiences using the C++ PDF library before its official launch. Your continual feedback after we release the library will be immensely helpful as we release new features and improve on existing features.",
+    "cards": [
+    {
+      "image": "/assets/images/card-1.svg",
+      "alt": "Feature 1"
+    },
+    {
+      "image": "/assets/images/card-2.svg",
+      "alt": "Feature 2"
+    },
+    {
+      "image": "/assets/images/card-3.svg",
+      "alt": "Feature 3"
+    }
+  ],
+  "cta": {
+    "heading1": "Sign up to our ",
+    "heading2": "Beta Program"
+  }
+  }
+}

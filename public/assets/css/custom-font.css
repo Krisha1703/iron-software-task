@@ -1,0 +1,31 @@
+@font-face {
+    font-family: 'Gotham Light';
+    src: url('/assets/fonts/Gotham/Gotham Light/Gotham Light.otf') format('opentype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham Medium';
+    src: url('/assets/fonts/Gotham/Gotham Medium/Gotham Medium.otf') format('opentype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham Bold';
+    src: url('/assets/fonts/Gotham/Gotham Bold/Gotham Bold.otf') format('opentype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham Black';
+    src: url('/assets/fonts/Gotham/Gotham Black/Gotham Black.otf') format('opentype');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
